@@ -1,16 +1,46 @@
-# React + Vite
+🧠 Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and interactive Quiz Application built with React and Vite. Test your knowledge by answering multiple-choice questions and receive your score instantly with a clean and responsive user interface.
 
-Currently, two official plugins are available:
+🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 Live Website: https://quizappsubraja.netlify.app/
 
-## React Compiler
+📌 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🎯 Multiple-choice quiz questions
+⚡ Instant answer validation
+📊 Real-time score tracking
+🔄 Restart quiz functionality
+📱 Responsive design for desktop and mobile
+🎨 Clean and user-friendly interface
 
-## Expanding the Oxlint configuration
+🛠️ Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+* React.js
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* 
+📷 Preview
+
+Visit the live application here:
+
+https://quizappsubraja.netlify.app/
+
+📚 What I Learned
+
+* Building reusable React components
+* Managing application state with React
+* Rendering data dynamically
+* Handling user interactions and events
+* Creating responsive UI using CSS
+* Deploying React applications with Netlify
+
+👩‍💻 Author
+
+Subraja.S
+
+GitHub: https://github.com/subraja-27
+
