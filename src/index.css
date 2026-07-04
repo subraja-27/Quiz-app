@@ -1,0 +1,9 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  height: 100vh;
+  background-image:linear-gradient( rgb(188, 227, 233),rgb(93, 201, 237));
+  font-family: 'Times New Roman', Times, serif;
+}
